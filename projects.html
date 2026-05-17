@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="Projetos de Pedro Cardoso Barbosa" />
+        <meta name="author" content="Pedro Cardoso Barbosa" />
+        <title>Projects | Pedro Cardoso Barbosa</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+        <style>
+            body { font-family: "Plus Jakarta Sans", sans-serif; background: #f8f7ff; }
+            .text-primary { color: #7c3aed !important; }
+            .bg-primary { background-color: #7c3aed !important; }
+            .btn-primary { background-color: #7c3aed; border-color: #7c3aed; }
+            .btn-primary:hover { background-color: #6d28d9; border-color: #6d28d9; }
+            .btn-outline-light:hover { background: white; color: #7c3aed !important; }
+            .text-gradient {
+                background: linear-gradient(135deg, #7c3aed 0%, #db2777 100%);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+            }
+            .bg-gradient-primary-to-secondary {
+                background: linear-gradient(135deg, #7c3aed 0%, #db2777 100%) !important;
+            }
+
+            /* Project cards */
+            .project-card {
+                border: none !important;
+                border-radius: 1.25rem !important;
+                overflow: hidden;
+                transition: transform 0.25s, box-shadow 0.25s;
+                cursor: default;
+            }
+            .project-card:hover {
+                transform: translateY(-6px);
+                box-shadow: 0 24px 48px rgba(124,58,237,0.18) !important;
+            }
+            .project-icon {
+                width: 56px;
+                height: 56px;
+                border-radius: 1rem;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 1.5rem;
+                flex-shrink: 0;
+            }
+            .tag {
+                display: inline-block;
+                font-size: 0.7rem;
+                font-weight: 700;
+                letter-spacing: 0.05em;
+                text-transform: uppercase;
+                padding: 0.25rem 0.65rem;
+                border-radius: 99px;
+                background: rgba(124,58,237,0.1);
+                color: #7c3aed;
+                margin-right: 0.35rem;
+                margin-bottom: 0.35rem;
+            }
+            .tag.pink { background: rgba(219,39,119,0.1); color: #db2777; }
+            .tag.slate { background: rgba(71,85,105,0.1); color: #475569; }
+
+            /* Code preview box */
+            .code-preview {
+                background: #1e1b4b;
+                border-radius: 0.75rem;
+                padding: 1rem 1.25rem;
+                font-family: 'Courier New', monospace;
+                font-size: 0.78rem;
+                color: #c4b5fd;
+                line-height: 1.6;
+                white-space: pre;
+                overflow-x: auto;
+                max-height: 160px;
+                overflow-y: hidden;
+            }
+            .code-preview .kw { color: #f472b6; }
+            .code-preview .fn { color: #818cf8; }
+            .code-preview .st { color: #6ee7b7; }
+            .code-preview .cm { color: #64748b; font-style: italic; }
+            .code-preview .nm { color: #fbbf24; }
+
+            /* Section label */
+            .section-label {
+                font-size: 0.72rem;
+                letter-spacing: 3px;
+                text-transform: uppercase;
+                color: #7c3aed;
+                font-weight: 700;
+            }
+
+            /* CTA */
+            .cta-section {
+                background: linear-gradient(135deg, #7c3aed 0%, #db2777 100%);
+            }
+        </style>
+    </head>
+    <body class="d-flex flex-column h-100">
+        <main class="flex-shrink-0">
+            <!-- Navigation -->
+            <nav class="navbar navbar-expand-lg navbar-light bg-white py-3 shadow-sm">
+                <div class="container px-5">
+                    <a class="navbar-brand" href="index.html"><span class="fw-bolder text-primary">Pedro Cardoso</span></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+                            <li class="nav-item"><a class="nav-link active" href="projects.html">Projects</a></li>
+
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Header -->
+            <section class="py-5">
+                <div class="container px-5 mb-2">
+                    <div class="text-center mb-5">
+                        <div class="section-label mb-3">Portfólio</div>
+                        <h1 class="display-5 fw-bolder mb-0"><span class="text-gradient d-inline">Meus Projetos</span></h1>
+                        <p class="text-muted mt-3 lead fw-light">Scripts Python desenvolvidos durante meus estudos de TI</p>
+                    </div>
+
+                    <div class="row gx-4 gy-4 justify-content-center">
+                        <div class="col-lg-10 col-xl-9">
+
+                            <!-- Project 1: Média Par/Ímpar -->
+                            <div class="card project-card shadow mb-4">
+                                <div class="card-body p-4 p-md-5">
+                                    <div class="d-flex align-items-start gap-4 mb-4">
+                                        <div class="project-icon bg-gradient-primary-to-secondary text-white">
+                                            <i class="bi bi-calculator"></i>
+                                        </div>
+                                        <div class="flex-grow-1">
+                                            <h2 class="fw-bolder fs-4 mb-1">Calculadora de Médias — Par e Ímpar</h2>
+                                            <div class="mb-2">
+                                                <span class="tag">Python</span>
+                                                <span class="tag">Loop</span>
+                                                <span class="tag slate">tarefa1.py</span>
+                                            </div>
+                                            <p class="text-muted mb-0">Programa que lê uma sequência de números e calcula separadamente a média dos pares e dos ímpares. Usa laço <code>while</code> com sentinela (0 para sair) e trata o caso de nenhum número de cada tipo ser inserido.</p>
+                                        </div>
+                                    </div>
+                                    <div class="code-preview"><span class="kw">while</span> <span class="fn">True</span>:
+    numero = <span class="fn">int</span>(<span class="fn">input</span>(<span class="st">"Digite um número (0 para sair): "</span>))
+    <span class="kw">if</span> numero == <span class="nm">0</span>:
+        <span class="kw">break</span>
+    <span class="kw">if</span> numero % <span class="nm">2</span> == <span class="nm">0</span>:
+        somap += numero  <span class="cm"># acumula pares</span>
+    <span class="kw">else</span>:
+        somai += numero  <span class="cm"># acumula ímpares</span></div>
+                                </div>
+                            </div>
+
+                            <!-- Project 2: Estatísticas -->
+                            <div class="card project-card shadow mb-4">
+                                <div class="card-body p-4 p-md-5">
+                                    <div class="d-flex align-items-start gap-4 mb-4">
+                                        <div class="project-icon bg-gradient-primary-to-secondary text-white">
+                                            <i class="bi bi-bar-chart-line"></i>
+                                        </div>
+                                        <div class="flex-grow-1">
+                                            <h2 class="fw-bolder fs-4 mb-1">Analisador Estatístico de Números</h2>
+                                            <div class="mb-2">
+                                                <span class="tag">Python</span>
+                                                <span class="tag">Estatística</span>
+                                                <span class="tag slate">tarefa2.py</span>
+                                            </div>
+                                            <p class="text-muted mb-0">Coleta valores em tempo real e exibe, a cada entrada, a quantidade, soma, média, maior e menor valor, além de contar quantos são maiores ou iguais a 50. Demonstra atualização de estado em loop.</p>
+                                        </div>
+                                    </div>
+                                    <div class="code-preview">    soma += numero
+    maior = numero <span class="kw">if</span> numero > maior <span class="kw">else</span> maior
+    menor = numero <span class="kw">if</span> numero < menor <span class="kw">else</span> menor
+    <span class="kw">if</span> numero >= <span class="nm">50</span>:
+        qtdmaior_50 += <span class="nm">1</span>
+    media = soma / qtd
+    <span class="fn">print</span>(<span class="st">"Maior valor:"</span>, maior)
+    <span class="fn">print</span>(<span class="st">"Menor valor:"</span>, menor)</div>
+                                </div>
+                            </div>
+
+                            <!-- Project 3: Urna -->
+                            <div class="card project-card shadow mb-4">
+                                <div class="card-body p-4 p-md-5">
+                                    <div class="d-flex align-items-start gap-4 mb-4">
+                                        <div class="project-icon bg-gradient-primary-to-secondary text-white">
+                                            <i class="bi bi-check2-square"></i>
+                                        </div>
+                                        <div class="flex-grow-1">
+                                            <h2 class="fw-bolder fs-4 mb-1">Urna Eletrônica Simulada</h2>
+                                            <div class="mb-2">
+                                                <span class="tag">Python</span>
+                                                <span class="tag pink">Lógica</span>
+                                                <span class="tag slate">tarefa3.py</span>
+                                            </div>
+                                            <p class="text-muted mb-0">Simula uma urna eletrônica com 3 candidatos, votos nulos e brancos. Ao final exibe o total de votos de cada opção e o percentual de nulos e brancos, com validação de votos inválidos.</p>
+                                        </div>
+                                    </div>
+                                    <div class="code-preview"><span class="kw">if</span> voto == <span class="nm">1</span>:   cand1 += <span class="nm">1</span>
+<span class="kw">elif</span> voto == <span class="nm">2</span>: cand2 += <span class="nm">1</span>
+<span class="kw">elif</span> voto == <span class="nm">3</span>: cand3 += <span class="nm">1</span>
+<span class="kw">elif</span> voto == <span class="nm">5</span>: nulo  += <span class="nm">1</span>  <span class="cm"># voto nulo</span>
+<span class="kw">elif</span> voto == <span class="nm">6</span>: branco += <span class="nm">1</span> <span class="cm"># voto branco</span>
+perc_nulo = (nulo / total) * <span class="nm">100</span>
+<span class="fn">print</span>(<span class="st">"Percentual nulos: {:.2f}%"</span>.<span class="fn">format</span>(perc_nulo))</div>
+                                </div>
+                            </div>
+
+                            <!-- Project 4: Sistema de Alunos -->
+                            <div class="card project-card shadow mb-4">
+                                <div class="card-body p-4 p-md-5">
+                                    <div class="d-flex align-items-start gap-4 mb-4">
+                                        <div class="project-icon bg-gradient-primary-to-secondary text-white">
+                                            <i class="bi bi-mortarboard"></i>
+                                        </div>
+                                        <div class="flex-grow-1">
+                                            <h2 class="fw-bolder fs-4 mb-1">Sistema de Notas — Aprovados e Reprovados</h2>
+                                            <div class="mb-2">
+                                                <span class="tag">Python</span>
+                                                <span class="tag">Educação</span>
+                                                <span class="tag slate">Valve Systems11.py</span>
+                                            </div>
+                                            <p class="text-muted mb-0">Recebe notas de alunos e classifica cada um como aprovado (nota ≥ 5) ou reprovado. Ao final exibe a quantidade de alunos, média da turma, total de aprovados e reprovados.</p>
+                                        </div>
+                                    </div>
+                                    <div class="code-preview"><span class="kw">if</span> numero >= <span class="nm">5</span>:
+    aprovados += <span class="nm">1</span>
+<span class="kw">else</span>:
+    reprovados += <span class="nm">1</span>
+<span class="cm"># resumo final</span>
+<span class="fn">print</span>(<span class="st">"Quantidade de alunos:"</span>, ct)
+<span class="fn">print</span>(<span class="st">"Media da turma:"</span>, media)
+<span class="fn">print</span>(<span class="st">"Aprovados:"</span>, aprovados)
+<span class="fn">print</span>(<span class="st">"Reprovados:"</span>, reprovados)</div>
+                                </div>
+                            </div>
+
+                            <!-- Project 5: Calculadora -->
+                            <div class="card project-card shadow mb-4">
+                                <div class="card-body p-4 p-md-5">
+                                    <div class="d-flex align-items-start gap-4 mb-4">
+                                        <div class="project-icon bg-gradient-primary-to-secondary text-white">
+                                            <i class="bi bi-plus-slash-minus"></i>
+                                        </div>
+                                        <div class="flex-grow-1">
+                                            <h2 class="fw-bolder fs-4 mb-1">Calculadora com Menu Interativo</h2>
+                                            <div class="mb-2">
+                                                <span class="tag">Python</span>
+                                                <span class="tag pink">Input/Output</span>
+                                                <span class="tag slate">Valve Systems7 / 13.py</span>
+                                            </div>
+                                            <p class="text-muted mb-0">Calculadora que recebe dois valores e permite ao usuário escolher entre soma, subtração, multiplicação e divisão via menu numérico. Versão aprimorada compara os números e oferece a operação desejada.</p>
+                                        </div>
+                                    </div>
+                                    <div class="code-preview">valor1 = <span class="fn">float</span>(<span class="fn">input</span>(<span class="st">"Qual o valor 1? "</span>))
+valor2 = <span class="fn">float</span>(<span class="fn">input</span>(<span class="st">"Qual o valor 2? "</span>))
+opcao = <span class="fn">int</span>(<span class="fn">input</span>(<span class="st">"[1] Somar [2] Subtrair [3] Multiplicar [4] Dividir: "</span>))
+<span class="kw">if</span>   opcao == <span class="nm">1</span>: <span class="fn">print</span>(<span class="st">"Resultado:"</span>, valor1 + valor2)
+<span class="kw">elif</span> opcao == <span class="nm">2</span>: <span class="fn">print</span>(<span class="st">"Resultado:"</span>, valor1 - valor2)
+<span class="kw">elif</span> opcao == <span class="nm">3</span>: <span class="fn">print</span>(<span class="st">"Resultado:"</span>, valor1 * valor2)
+<span class="kw">elif</span> opcao == <span class="nm">4</span>: <span class="fn">print</span>(<span class="st">"Resultado:"</span>, valor1 / valor2)</div>
+                                </div>
+                            </div>
+
+                            <!-- Project 6: Contadores e Operadores -->
+                            <div class="card project-card shadow mb-4">
+                                <div class="card-body p-4 p-md-5">
+                                    <div class="d-flex align-items-start gap-4 mb-4">
+                                        <div class="project-icon bg-gradient-primary-to-secondary text-white">
+                                            <i class="bi bi-123"></i>
+                                        </div>
+                                        <div class="flex-grow-1">
+                                            <h2 class="fw-bolder fs-4 mb-1">Série: Operadores e Contadores em Python</h2>
+                                            <div class="mb-2">
+                                                <span class="tag">Python</span>
+                                                <span class="tag">Fundamentos</span>
+                                                <span class="tag slate">Valve Systems 1–10</span>
+                                            </div>
+                                            <p class="text-muted mb-0">Série de scripts explorando fundamentos da linguagem: operadores aritméticos (<code>//</code>, <code>%</code>, <code>**</code>), tipos de dados (<code>int</code>, <code>float</code>, <code>complex</code>), contadores com <code>while</code>, acumuladores e ordenação de números.</p>
+                                        </div>
+                                    </div>
+                                    <div class="code-preview"><span class="cm"># Operadores aritméticos</span>
+<span class="fn">print</span>(<span class="nm">7</span> * <span class="nm">2</span>)   <span class="cm"># 14  — multiplicação</span>
+<span class="fn">print</span>(<span class="nm">7</span> / <span class="nm">2</span>)   <span class="cm"># 3.5 — divisão real</span>
+<span class="fn">print</span>(<span class="nm">7</span> // <span class="nm">2</span>)  <span class="cm"># 3   — divisão inteira</span>
+<span class="fn">print</span>(<span class="nm">7</span> % <span class="nm">2</span>)   <span class="cm"># 1   — resto</span>
+<span class="fn">print</span>(<span class="nm">7</span> ** <span class="nm">2</span>)  <span class="cm"># 49  — potência</span></div>
+                                </div>
+                            </div>
+
+                            <!-- Project 7: Notas com estatísticas -->
+                            <div class="card project-card shadow mb-5">
+                                <div class="card-body p-4 p-md-5">
+                                    <div class="d-flex align-items-start gap-4 mb-4">
+                                        <div class="project-icon bg-gradient-primary-to-secondary text-white">
+                                            <i class="bi bi-list-ol"></i>
+                                        </div>
+                                        <div class="flex-grow-1">
+                                            <h2 class="fw-bolder fs-4 mb-1">Analisador de Notas com Contador de Destaques</h2>
+                                            <div class="mb-2">
+                                                <span class="tag">Python</span>
+                                                <span class="tag pink">Análise</span>
+                                                <span class="tag slate">Valve systems 12.py</span>
+                                            </div>
+                                            <p class="text-muted mb-0">Lê notas via terminal até o usuário digitar "sair" e ao final exibe a quantidade total, soma, média e quantas notas foram maiores que 20 (destaques da turma).</p>
+                                        </div>
+                                    </div>
+                                    <div class="code-preview"><span class="kw">while</span> <span class="fn">True</span>:
+    numero = <span class="fn">input</span>(<span class="st">'Digite a nota:'</span>)
+    <span class="kw">if</span> numero == <span class="st">"sair"</span>: <span class="kw">break</span>
+    numero = <span class="fn">int</span>(numero)
+    soma += numero
+    <span class="kw">if</span> numero >= <span class="nm">20</span>:
+        cafe += <span class="nm">1</span>  <span class="cm"># contador de destaques</span>
+<span class="fn">print</span>(<span class="st">"Notas acima de 20:"</span>, cafe)</div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CTA -->
+            <section class="py-5 cta-section text-white">
+                <div class="container px-5 my-5">
+                    <div class="text-center">
+                        <h2 class="display-5 fw-bolder mb-3">Vamos construir algo juntos?</h2>
+                        <p class="lead fw-light mb-4 opacity-75">Estou sempre aberto a novos projetos e colaborações.</p>
+                        <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center">
+                            <a class="btn btn-outline-light btn-lg px-4 py-3 fs-6 fw-bolder d-flex align-items-center gap-2" href="mailto:pedrocbarbosa27@gmail.com">
+                                <i class="bi bi-envelope-fill"></i> pedrocbarbosa27@gmail.com
+                            </a>
+                            <a class="btn btn-outline-light btn-lg px-4 py-3 fs-6 fw-bolder d-flex align-items-center gap-2" href="https://www.linkedin.com/in/pedro-cardoso-1b82a32a5" target="_blank">
+                                <i class="bi bi-linkedin"></i> LinkedIn
+                            </a>
+                            <a class="btn btn-outline-light btn-lg px-4 py-3 fs-6 fw-bolder d-flex align-items-center gap-2" href="https://github.com/Peter-Hubdev" target="_blank">
+                                <i class="bi bi-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-white py-4 mt-auto">
+            <div class="container px-5">
+                <div class="row align-items-center justify-content-between flex-column flex-sm-row">
+                    <div class="col-auto"><div class="small m-0">Copyright &copy; Pedro Cardoso Barbosa 2025</div></div>
+                    <div class="col-auto">
+                        <a class="small text-muted" href="mailto:pedrocbarbosa27@gmail.com">pedrocbarbosa27@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>
