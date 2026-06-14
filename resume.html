@@ -58,25 +58,6 @@
                 color: #7c3aed;
                 font-weight: 700;
             }
-            .timeline-dot {
-                width: 12px;
-                height: 12px;
-                border-radius: 50%;
-                background: linear-gradient(135deg, #7c3aed 0%, #db2777 100%);
-                flex-shrink: 0;
-                margin-top: 4px;
-            }
-            .phase-badge {
-                font-size: 0.7rem;
-                font-weight: 700;
-                letter-spacing: 1px;
-                text-transform: uppercase;
-                background: linear-gradient(135deg, rgba(124,58,237,0.12), rgba(219,39,119,0.12));
-                border: 1px solid rgba(124,58,237,0.2);
-                color: #6d28d9;
-                border-radius: 0.5rem;
-                padding: 0.2rem 0.6rem;
-            }
         </style>
     </head>
     <body class="d-flex flex-column h-100">
@@ -91,6 +72,7 @@
                             <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
                             <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
                             <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+
                         </ul>
                     </div>
                 </div>
@@ -100,7 +82,7 @@
             <div class="container px-5 my-5">
                 <div class="text-center mb-5">
                     <h1 class="display-5 fw-bolder mb-0"><span class="text-gradient d-inline">Resume</span></h1>
-                    <p class="text-muted mt-2">Pedro Cardoso Barbosa &mdash; Estudante de ADS · CEUB</p>
+                    <p class="text-muted mt-2">Pedro Cardoso Barbosa &mdash; Estudante de TI</p>
                 </div>
                 <div class="row gx-5 justify-content-center">
                     <div class="col-lg-11 col-xl-9 col-xxl-8">
@@ -152,68 +134,14 @@
                                         <div class="col text-center text-lg-start mb-4 mb-lg-0">
                                             <div class="bg-light p-4 rounded-4">
                                                 <div class="text-primary fw-bolder mb-2">Em andamento</div>
-                                                <div class="small fw-bolder">Análise e Desenvolvimento de Sistemas</div>
-                                                <div class="small text-muted">Centro Universitário de Brasília — CEUB</div>
-                                                <div class="small text-muted">Asa Norte, Brasília — DF</div>
+                                                <div class="small fw-bolder">Tecnologia da Informação</div>
+                                                <div class="small text-muted">Estudante de TI</div>
+                                                <div class="small text-muted">Brasil</div>
                                             </div>
                                         </div>
                                         <div class="col-lg-8">
-                                            <p class="mb-0 text-muted">Cursando Análise e Desenvolvimento de Sistemas no CEUB (Asa Norte — DF), com foco em desenvolvimento de software, segurança da informação, versionamento e boas práticas de engenharia. Aplico ativamente os conhecimentos adquiridos em projetos práticos com integração de APIs, uso estratégico de IA e deploy em produção.</p>
+                                            <p class="mb-0 text-muted">Cursando graduação na área de Tecnologia da Informação, com foco em desenvolvimento de software, redes e sistemas. Buscando constantemente ampliar conhecimentos técnicos e práticos na área.</p>
                                         </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </section>
-
-                        <!-- Project Section -->
-                        <section>
-                            <div class="d-flex align-items-center justify-content-between mb-4">
-                                <h2 class="text-primary fw-bolder mb-0">Projeto Acadêmico</h2>
-                            </div>
-                            <div class="card shadow border-0 rounded-4 mb-5">
-                                <div class="card-body p-5">
-                                    <div class="d-flex align-items-center mb-3">
-                                        <div class="feature bg-gradient-primary-to-secondary text-white rounded-3 me-3"><i class="bi bi-box-seam"></i></div>
-                                        <div>
-                                            <h4 class="fw-bolder mb-0">PortfolioHUB</h4>
-                                            <span class="small text-muted">Implantação com apoio de IA · Entrega: 14/06/2026</span>
-                                        </div>
-                                    </div>
-                                    <p class="text-muted mb-4">Implementação de um portfólio profissional integrado ao GitHub, utilizando o <strong>Google Gemini Pro</strong> como consultor técnico residente (DevOps &amp; Security Advisor). O projeto percorreu um ciclo completo de implantação de software — do planejamento ao deploy em produção.</p>
-
-                                    <!-- Phases -->
-                                    <div class="section-label mb-3">Fases de Implantação</div>
-                                    <div class="d-flex flex-column gap-3 mb-4">
-                                        <div class="d-flex gap-3 align-items-start">
-                                            <div class="timeline-dot mt-1"></div>
-                                            <div><span class="phase-badge me-2">Fase 1</span><span class="small fw-bolder">Planejamento &amp; Engenharia de Prompt</span> — Definição da arquitetura e configuração do System Prompt dedicado para o Gemini atuar como DevOps Advisor.</div>
-                                        </div>
-                                        <div class="d-flex gap-3 align-items-start">
-                                            <div class="timeline-dot mt-1"></div>
-                                            <div><span class="phase-badge me-2">Fase 2</span><span class="small fw-bolder">Infraestrutura &amp; Versionamento</span> — Criação do repositório privado no GitHub com <em>.gitignore</em> customizado, mapeamento de APIs e integração dinâmica de projetos.</div>
-                                        </div>
-                                        <div class="d-flex gap-3 align-items-start">
-                                            <div class="timeline-dot mt-1"></div>
-                                            <div><span class="phase-badge me-2">Fase 3</span><span class="small fw-bolder">Segurança &amp; Autenticação</span> — RBAC com Princípio do Menor Privilégio, 2FA obrigatório, Branch Protection, Secret Scanning e Dependabot ativo.</div>
-                                        </div>
-                                        <div class="d-flex gap-3 align-items-start">
-                                            <div class="timeline-dot mt-1"></div>
-                                            <div><span class="phase-badge me-2">Fase 4</span><span class="small fw-bolder">Integração &amp; Testes</span> — Resolução de conflitos de API, rate limiting, testes de requisições simultâneas e Feature Branch Workflow com Conventional Commits.</div>
-                                        </div>
-                                        <div class="d-flex gap-3 align-items-start">
-                                            <div class="timeline-dot mt-1"></div>
-                                            <div><span class="phase-badge me-2">Fase 5</span><span class="small fw-bolder">Deploy &amp; Homologação</span> — Publicação em servidor com SSL/TLS (HTTPS) ativo, otimização de ativos estáticos e auditoria final de links.</div>
-                                        </div>
-                                    </div>
-
-                                    <!-- Learnings -->
-                                    <div class="section-label mb-3">O que aprendi</div>
-                                    <div class="row row-cols-1 row-cols-md-2 g-3">
-                                        <div class="col"><div class="skill-badge h-100"><i class="bi bi-robot me-2" style="color:#db2777"></i>IA como ferramenta de apoio real</div></div>
-                                        <div class="col"><div class="skill-badge h-100"><i class="bi bi-git me-2" style="color:#db2777"></i>Git &amp; GitHub profissional</div></div>
-                                        <div class="col"><div class="skill-badge h-100"><i class="bi bi-shield-check me-2" style="color:#db2777"></i>Segurança desde o início do projeto</div></div>
-                                        <div class="col"><div class="skill-badge h-100"><i class="bi bi-file-earmark-text me-2" style="color:#db2777"></i>Documentar e versionar são tão importantes quanto codificar</div></div>
-                                        <div class="col"><div class="skill-badge h-100"><i class="bi bi-arrow-repeat me-2" style="color:#db2777"></i>Ciclo completo de implantação de software</div></div>
                                     </div>
                                 </div>
                             </div>
@@ -238,16 +166,13 @@
                                             <div class="col"><div class="skill-badge h-100">Lógica de Programação</div></div>
                                             <div class="col"><div class="skill-badge h-100">Gestão de Banco de Dados</div></div>
                                             <div class="col"><div class="skill-badge h-100">Redes de Computadores</div></div>
-                                            <div class="col"><div class="skill-badge h-100">Segurança da Informação</div></div>
-                                            <div class="col"><div class="skill-badge h-100">Integração de APIs</div></div>
-                                            <div class="col"><div class="skill-badge h-100">Análise de Requisitos</div></div>
                                         </div>
                                     </div>
                                     <!-- Languages / Tech -->
                                     <div class="mb-0">
                                         <div class="d-flex align-items-center mb-4">
                                             <div class="feature bg-gradient-primary-to-secondary text-white rounded-3 me-3"><i class="bi bi-code-slash"></i></div>
-                                            <h3 class="fw-bolder mb-0"><span class="text-gradient d-inline">Tecnologias &amp; Linguagens</span></h3>
+                                            <h3 class="fw-bolder mb-0"><span class="text-gradient d-inline">Tecnologias & Linguagens</span></h3>
                                         </div>
                                         <div class="row row-cols-1 row-cols-md-3 g-3">
                                             <div class="col"><div class="skill-badge h-100">HTML &amp; CSS</div></div>
@@ -256,9 +181,6 @@
                                             <div class="col"><div class="skill-badge h-100">Git &amp; GitHub</div></div>
                                             <div class="col"><div class="skill-badge h-100">SQL</div></div>
                                             <div class="col"><div class="skill-badge h-100">Bootstrap</div></div>
-                                            <div class="col"><div class="skill-badge h-100">GitHub API</div></div>
-                                            <div class="col"><div class="skill-badge h-100">Google Gemini Pro</div></div>
-                                            <div class="col"><div class="skill-badge h-100">SSL/TLS &amp; Deploy</div></div>
                                         </div>
                                     </div>
                                 </div>
